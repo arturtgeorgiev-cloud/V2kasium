@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Todo List</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="task_hint">Введите задачу...</string>
+    <string name="no_tasks">Нет задач. Добавьте новую!</string>
+    <string name="complete">Готово</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+</resources>
